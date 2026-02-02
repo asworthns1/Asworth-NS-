@@ -1,0 +1,81 @@
+/* Reset & Basics */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+body, html { height: 100%; overflow-x: hidden; color: #fff; }
+
+/* Video Background */
+#bg-video {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+.overlay {
+    position: fixed;
+    top:0; left:0; width:100%; height:100%;
+    background: rgba(0,0,0,0.6);
+    z-index: -1;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 150px 20px 100px;
+}
+header h1 {
+    font-size: 4em;
+    color: #ffb347;
+    text-shadow: 0 0 20px #ffb347;
+}
+header p {
+    font-size: 1.5em;
+    margin-top: 20px;
+    color: #fff;
+}
+
+/* Gallery */
+section { padding: 80px 20px; text-align: center; }
+section h2 { font-size: 2.5em; margin-bottom: 50px; color: #ffb347; text-shadow: 0 0 10px #ffb347; }
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+.photo-grid img {
+    width: 100%;
+    border-radius: 15px;
+    transition: transform 0.4s, box-shadow 0.4s;
+    cursor: pointer;
+}
+.photo-grid img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #ffb347;
+}
+
+/* Certificates */
+.certificates-grid {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+.certificates-grid a {
+    background: #ffb347;
+    padding: 20px 40px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.certificates-grid a:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ffb347;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    header h1 { font-size: 3em; }
+    header p { font-size: 1.2em; }
+}
